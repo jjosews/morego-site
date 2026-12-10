@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="783.849" height="715.792" viewBox="0 0 783.849 715.792" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="bg-blur-decorations" filter="url(#filter0_f_7078_4868)">
+<ellipse id="blur-ellipse-1" cx="191.965" cy="157.838" rx="191.965" ry="157.838" transform="matrix(0.998956 0.0456902 0.0491242 0.998793 192.406 191.477)" fill="url(#paint0_linear_7078_4868)"/>
+<ellipse id="blur-ellipse-2" cx="147.534" cy="121.328" rx="147.534" ry="121.328" transform="matrix(0.998956 0.0456902 0.0491242 0.998793 238.585 229.974)" fill="url(#paint1_linear_7078_4868)"/>
+<ellipse id="blur-ellipse-3" cx="102.533" cy="84.2553" rx="102.533" ry="84.2553" transform="matrix(0.998956 0.0456902 0.0491242 0.998793 285.36 269.057)" fill="url(#paint2_linear_7078_4868)"/>
+</g>
+<defs>
+<filter id="filter0_f_7078_4868" x="1.90735e-06" y="4.76837e-06" width="783.849" height="715.792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="100" result="effect1_foregroundBlur_7078_4868"/>
+</filter>
+<linearGradient id="paint0_linear_7078_4868" x1="191.965" y1="-157.838" x2="191.965" y2="157.838" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF4E90"/>
+<stop offset="1" stop-color="#FF4E90" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_7078_4868" x1="147.534" y1="-121.328" x2="147.534" y2="121.328" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5C55"/>
+<stop offset="1" stop-color="#FF5C55" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_7078_4868" x1="102.533" y1="-84.2553" x2="102.533" y2="84.2553" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D057FF"/>
+<stop offset="1" stop-color="#D057FF" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

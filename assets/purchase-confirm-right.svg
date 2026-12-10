@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="748" height="816.052" viewBox="0 0 748 816.052" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="bg-blur-decorations" filter="url(#filter0_f_7025_15043)">
+<ellipse id="blur-ellipse-1" cx="374" cy="408.026" rx="174" ry="208.026" fill="url(#paint0_linear_7025_15043)"/>
+<ellipse id="blur-ellipse-2" cx="374.001" cy="408.025" rx="133.727" ry="159.906" fill="url(#paint1_linear_7025_15043)"/>
+<ellipse id="blur-ellipse-3" cx="374" cy="408.025" rx="92.9377" ry="111.046" fill="url(#paint2_linear_7025_15043)"/>
+</g>
+<defs>
+<filter id="filter0_f_7025_15043" x="4.74775e-06" y="-2.28499e-06" width="748" height="816.052" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="100" result="effect1_foregroundBlur_7025_15043"/>
+</filter>
+<linearGradient id="paint0_linear_7025_15043" x1="374" y1="-8.02594" x2="374" y2="408.026" gradientUnits="userSpaceOnUse">
+<stop stop-color="#95B9FF"/>
+<stop offset="1" stop-color="#95B9FF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_7025_15043" x1="374.001" y1="88.2132" x2="374.001" y2="408.025" gradientUnits="userSpaceOnUse">
+<stop stop-color="#95B9FF"/>
+<stop offset="1" stop-color="#95B9FF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_7025_15043" x1="374" y1="185.933" x2="374" y2="408.025" gradientUnits="userSpaceOnUse">
+<stop stop-color="#95B9FF"/>
+<stop offset="1" stop-color="#95B9FF" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
